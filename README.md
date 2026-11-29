@@ -1,7 +1,7 @@
 # Microservices E-commerce
 
 E-commerce application built on a microservices architecture with **Spring Boot 4** and **Spring Cloud**, developed as the hands-on project of the course
-[**Spring Boot 4: Arquitectura de Microservicios**](https://cursos.devtalles.com/courses/spring-boot-microservicios) by DevTalles (instructor: Gabriel Chaldú).
+[**Spring Boot 4: Microservices Architecture**](https://cursos.devtalles.com/courses/spring-boot-microservicios) by DevTalles (instructor: Gabriel Chaldú).
 
 The project walks through the full evolution of a distributed architecture: from a single isolated service to an event-driven, secure, observable system deployed on Kubernetes.
 
