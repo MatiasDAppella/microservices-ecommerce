@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: discovery-server
+server:
+  port: 8761
+
+# Eureka is designed to run as a cluster of servers rather than as a single instance;
+# so each Eureka instance acts as both a server and a client of the others.
+eureka:
+  client:
+    # Disable multiple-instances behavior
+    register-with-eureka: false
+    # Disable sync with other (non-existent) instances
+    fetch-registry: false
